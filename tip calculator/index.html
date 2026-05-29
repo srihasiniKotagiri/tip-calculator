@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="./script.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <section class="tip-calculator-card" aria-label="Tip calculator">
+            <h1 class="tip-calculator-heading">Tip Calculator</h1>
+            <div class="form-container">
+                <div>
+                    <p class="input-label">Bill Amount</p>
+                    <input id="billAmount" type="number" min="0" step="0.01" class="user-input" placeholder="0.00">
+                </div>
+
+                <div>
+                    <p class="input-label">Percentage Tip</p>
+                    <input id="percentageTip" type="number" min="0" step="0.1" class="user-input" placeholder="10">
+                </div>
+
+                <div>
+                    <p class="input-label">Tip Amount</p>
+                    <input id="tipAmount" type="text" class="user-input" readonly aria-readonly="true">
+                </div>
+
+                <div>
+                    <p class="input-label">Total</p>
+                    <input id="totalAmount" type="text" class="user-input" readonly aria-readonly="true">
+                </div>
+
+                <div class="text-center">
+                    <button onclick="calculatedTip()" class="calculate-tip-button" id="calculateButton" type="button">Calculate</button>
+                    <p id="errorMessage" class="error-message" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="./node.js" defer></script>
+</body>
+</html>

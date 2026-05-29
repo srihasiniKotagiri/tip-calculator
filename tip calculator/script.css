@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: #e6f0ff;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+    background: linear-gradient(180deg, #eaf3ff 0%, #d6e7ff 100%);
+}
+
+.tip-calculator-card {
+    width: 100%;
+    max-width: 420px;
+    background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+    border: 1px solid rgba(47, 94, 191, 0.14);
+    border-radius: 26px;
+    box-shadow: 0 24px 60px rgba(19, 49, 122, 0.18);
+    padding: 36px 32px;
+}
+
+.tip-calculator-heading {
+    color: #1f4fb3;
+    font-size: 40px;
+    font-weight: 800;
+    margin: 0 0 28px;
+    text-align: center;
+    letter-spacing: -0.02em;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-label {
+    color: #5c7188;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.user-input {
+    height: 46px;
+    width: 100%;
+    border: 1px solid #ccd6e2;
+    border-radius: 12px;
+    padding: 0 14px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1b2942;
+    text-align: right;
+    outline: none;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.user-input:focus {
+    border-color: #2b62eb;
+    box-shadow: 0 0 0 4px rgba(43, 98, 235, 0.14);
+}
+
+.calculate-tip-button {
+    background: linear-gradient(180deg, #2471f0 0%, #1152cf 100%);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    border: none;
+    border-radius: 999px;
+    height: 48px;
+    width: 180px;
+    margin: 0 auto;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(17, 82, 207, 0.28);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.calculate-tip-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 28px rgba(17, 82, 207, 0.34);
+}
+
+.error-message {
+    color: #cf1124;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 8px 0 0;
+    min-height: 20px;
+    text-align: center;
+}
+.button {
+    display: flex;
+    justify-self: start;
+    text-align: center;
+    background-color: #1f4fb3;
+}
